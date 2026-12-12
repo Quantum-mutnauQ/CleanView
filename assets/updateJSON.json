@@ -44,6 +44,8 @@
         "26.2-latest": "2",
         "26.2-recommended": "2",
         "26.3-latest": "2",
-        "26.3-recommended": "2"
+        "26.3-recommended": "2",
+        "26.4-latest": "2",
+        "26.4-recommended": "2"
     }
 }
